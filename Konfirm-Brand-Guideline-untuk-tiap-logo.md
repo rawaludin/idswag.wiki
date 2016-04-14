@@ -1,8 +1,11 @@
 Centang yang udah 
 
-- [x] NodeJS
-- [ ] CodeIgniter
-- [ ] Laravel
+- 👍 NodeJS 
+https://nodejs.org/static/documents/trademark-policy.pdf
+- ? CodeIgniter
+- ? Laravel
+- 👎 Github https://github.com/logos
 
 
-Kalau mau tambah, edit aja file ini.
+Format: 
+👍 (kalau diperbolehkan) / 👎 (kalau tidak boleh) | nama logo | link ke policy
